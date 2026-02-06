@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Player</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="logo">KLD Player</div>
+</header>
+
+<div class="player">
+  <div class="video-wrap">
+    <iframe id="frame" allowfullscreen></iframe>
+  </div>
+
+  <div class="sources" id="sources"></div>
+
+  <div id="info" class="details"></div>
+
+  <div class="downloads" id="downloads"></div>
+</div>
+
+<nav class="bottombar">
+  <a href="/" style="color:#aaa"><i class="fa-solid fa-house"></i></a>
+  <i class="fa-solid fa-play active"></i>
+</nav>
+
+<script src="player.js"></script>
+</body>
+</html>
